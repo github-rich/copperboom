@@ -3,7 +3,7 @@ layout: post
 title:  "Happy Holidays from GilmoreGirlsBlog!"
 subtitle: "Originally GilmoreNews but you get the idea"
 originally-posted: 2014-12-23
-image: /
+image: /assets/images/image34.jpg
 image-alt-text: "Rory and Lorelai doing their best to celebrate a belated Christmas"
 categories: archive
 ---
