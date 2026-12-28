@@ -1,10 +1,10 @@
 ---
 layout: post
-title:  "Our Jess and Rachel talk to Amy Sherman-Palladino!"
-subtitle: "PLUS Competition Time - RT to WIN!!"
+title:  "An Interview - Graduates in Wonderland talk to Amy Sherman-Palladino"
+subtitle: "Competition now expired but book remains great"
 originally-posted: 2015-05-05
 image: /assets/images/image53.jpg
-image-alt-text: "alt-text here please"
+image-alt-text: "Cover of Graduates in Wonderland - A Memoir of Friendship"
 categories: archive
 ---
 Gilmore Girls fans **Jessica Pan and Rachel Kapelke-Dale** have written a marvellously entertaining book about their travelling adventures and found themselves chatting to Gilmore Girls creator, Amy Sherman-Palladino about translating it to screen.
